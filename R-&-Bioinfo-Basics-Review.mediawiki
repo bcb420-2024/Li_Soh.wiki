@@ -12,7 +12,7 @@ Already installed Docker.
 : Instance of an image (ie 1 image can have multiple containers)
 ; Image
 : blueprint for container
-[https://imgur.com/a/5mYS2A3]
+[[https://imgur.com/a/5mYS2A3]]
 
 ===Difficulties===
 
