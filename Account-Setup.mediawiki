@@ -1,2 +1,8 @@
 ==List of Finished Items==
-N/A
+* Submit issue w github name
+* Set up wiki page
+* Set up journal pages
+* Link wiki & repo to Student Wiki page
+* Install docker 
+* Create new image and container from [https://hub.docker.com/repository/docker/risserlin/bcb420-base-image BCB420 dockerfile]
+* Document progress
