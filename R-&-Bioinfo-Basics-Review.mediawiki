@@ -7,7 +7,7 @@
 ----
 
 ====Misc====
-* Thus far, knowing sequence =/= predicting protein fx, PPI, structural framework etc
+* Thus far, knowing gene sequence =/= predicting protein fx, PPI, structural framework etc
 * Journal Subscription
 ** Already subscribed to NAR, Nature
 ** Subcribe to Bioinformatics Journal
