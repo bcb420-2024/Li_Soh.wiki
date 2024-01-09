@@ -1,5 +1,5 @@
 ==List of Finished Items==
-* Submit issue w github name "Done"
+* Submit issue w github name '''Done'''
 * Set up wiki page 'Done'
 * Set up journal pages 'Done'
 * Link wiki & repo to Student Wiki page 'Done'
