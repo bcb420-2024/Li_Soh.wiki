@@ -8,7 +8,7 @@ You can reach me at lq.soh@mail.utoronto.ca
 
 ==Journal==
 # Basics
-* [[Account Setup]]
-* [[R & Bioinfo Basics Review]]
+#* [[Account Setup]]
+#* [[R & Bioinfo Basics Review]]
 
 {{CC-By}}
