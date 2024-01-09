@@ -1,7 +1,7 @@
 ==R & Docker Review==
 <blockquote>
 ; Objective
-: Familiarize with R & Docker terms & setups
+* Familiarize with R & Docker terms & setups
 </blockquote>
 ====R installation====
 Already installed R & Rstudio.
