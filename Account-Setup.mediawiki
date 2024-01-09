@@ -1,8 +1,8 @@
 ==List of Finished Items==
-* Submit issue w github name '''Done'''
-* Set up wiki page 'Done'
-* Set up journal pages 'Done'
-* Link wiki & repo to Student Wiki page 'Done'
-* Install docker 'Done'
-* Create new image and container from [https://hub.docker.com/repository/docker/risserlin/bcb420-base-image BCB420 dockerfile]
-* Document progress 'Ongoing'
+* Submit issue w github name    '''DONE'''
+* Set up wiki page    '''DONE'''
+* Set up journal pages    '''DONE'''
+* Link wiki & repo to Student Wiki page    '''DONE'''
+* Install docker    '''DONE'''
+* Create new image and container from [https://hub.docker.com/repository/docker/risserlin/bcb420-base-image BCB420 dockerfile]    '''DONE'''
+* Document progress    '''ONGOING'''
