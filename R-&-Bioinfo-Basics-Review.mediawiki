@@ -1,10 +1,17 @@
-===R Review===
+===R & Docker Review===
+; Objective
+: Familiarize with R & Docker terms & setups
 ====R installation====
 Already installed R & Rstudio.
 ====Docker====
 Already installed Docker.
 ; Container
-: Environment-independent software that has all the necessary codes & dependencies to run the program.
+: Environment-independent software that has all the necessary codes & dependencies to run the program. 
+: Instance of an image (ie 1 image can have multiple containers)
+; Image
+: blueprint for container
+
+====Difficulties
 
 
 ----
@@ -13,7 +20,7 @@ Already installed Docker.
 
 ----
 
-====Misc====
+===Misc===
 * Thus far, knowing gene sequence =/= predicting protein fx, PPI, structural framework etc
 * Journal Subscription
 ** Already subscribed to NAR, Nature
