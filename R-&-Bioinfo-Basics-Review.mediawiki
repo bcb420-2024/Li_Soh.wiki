@@ -12,11 +12,12 @@ Already installed Docker.
 : Instance of an image (ie 1 image can have multiple containers)
 ; Image
 : blueprint for container
+; Dockerfile
+: Sets of commands to create an image
+: Commands include: FROM, RUN, COPY, CMD, ENTRYPOINT
 [[https://imgur.com/a/5mYS2A3]]
 
 ===Difficulties===
-
-[[https://github.com/bcb420-2024/Li_Soh/assets/73536862/1d3aeb8b-b65b-48de-b4d8-87b20977863f]]
 
 ----
 
