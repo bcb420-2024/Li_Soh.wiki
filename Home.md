@@ -7,6 +7,7 @@ Hi, my name's Li Quan Soh. I am currently specializing in Bioinformatics and min
 You can reach me at lq.soh@mail.utoronto.ca
 
 ==Journal==
+# Basics
 * [[Account Setup]]
 * [[R & Bioinfo Basics Review]]
 
