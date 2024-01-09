@@ -1,6 +1,8 @@
-===R & Docker Review===
+==R & Docker Review==
+<blockquote>
 ; Objective
 : Familiarize with R & Docker terms & setups
+</blockquote>
 ====R installation====
 Already installed R & Rstudio.
 ====Docker====
@@ -11,16 +13,16 @@ Already installed Docker.
 ; Image
 : blueprint for container
 
-====Difficulties
+===Difficulties===
 
 
 ----
 
-===Bioinfo Basics Review===
+==Bioinfo Basics Review==
 
 ----
 
-===Misc===
+==Misc==
 * Thus far, knowing gene sequence =/= predicting protein fx, PPI, structural framework etc
 * Journal Subscription
 ** Already subscribed to NAR, Nature
