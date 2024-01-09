@@ -11,7 +11,7 @@
 * Journal Subscription
 ** Already subscribed to NAR, Nature
 ** Subcribe to Bioinformatics Journal
-** Check out [[bioinformatics.ca/]] and [https://www.iscb.org/ ISCB]
+** Check out https://bioinformatics.ca and [https://www.iscb.org/ ISCB]
 ; GWAS (Genome-wide Assoc Study)
 : Compare genome from different people to find genetic markers (eg SNP, STR etc)
 
