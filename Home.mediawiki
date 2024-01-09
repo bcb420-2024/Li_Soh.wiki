@@ -2,7 +2,7 @@
 
 ==About Me==
 
-Hi, my name's Li Quan Soh. I am currently specializing in Bioinformatics and minoring in Comp Sci & Stats. 
+Hi, my name's Li Quan Soh. I specialize in Bioinformatics and minor in Comp Sci & Stats. I am currently taking STA303, STA365, CSC258 and GGR223. DM me if you're also taking those other courses.
 
 You can reach me at lq.soh@mail.utoronto.ca
 
