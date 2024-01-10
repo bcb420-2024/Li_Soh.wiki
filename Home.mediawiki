@@ -2,7 +2,7 @@
 
 ==About Me==
 
-Hi, my name's Li Quan Soh. I specialize in Bioinformatics and minor in Comp Sci & Stats. I am currently taking STA303, STA365, CSC258 and GGR223. DM me if you're also taking these courses too!
+Hi, my name's Li Quan Soh. I specialize in Bioinformatics and minor in Comp Sci & Stats. I am currently taking STA303, CSC310, CSC258 and GGR223. DM me if you're also taking these courses too!
 
 You can reach me at lq.soh@mail.utoronto.ca
 
@@ -10,5 +10,8 @@ You can reach me at lq.soh@mail.utoronto.ca
 # Basics
 #* [[Account Setup]]
 #* [[R & Bioinfo Basics Review]]
+# Literature Review
+#* The five pillars of computational reproducibility: bioinformatics and beyond
+#* Reproducible, scalable, and shareable analysis pipelines with bioinformatics workflow managers
 
 {{CC-By}}
