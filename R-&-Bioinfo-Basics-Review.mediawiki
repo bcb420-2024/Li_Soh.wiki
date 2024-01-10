@@ -15,7 +15,8 @@ Already installed Docker.
 ; Dockerfile
 : Sets of commands to create an image
 : Commands include: FROM, RUN, COPY, CMD, ENTRYPOINT
-[[https://imgur.com/a/5mYS2A3]]
+Layout of Docker (Isserlin 2024): [[https://imgur.com/a/5mYS2A3]]
+
 
 ===Difficulties===
 
