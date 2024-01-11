@@ -17,6 +17,9 @@ Already installed Docker.
 : Commands include: FROM, RUN, COPY, CMD, ENTRYPOINT
 Layout of Docker (Isserlin 2024): [[https://imgur.com/a/5mYS2A3]]
 
+* Useful R commands
+
+
 
 ===Difficulties===
 
