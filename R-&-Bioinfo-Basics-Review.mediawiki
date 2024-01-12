@@ -134,9 +134,31 @@ a <- rep(item, numRep)
 
 ====1.7 R Plots====
 
+* Useful functions
+** plot()
+** pie()
+** hist()
+** stripchart()
+** stem()
+** barplot()
+** boxplot()
 
+'''Reference Examples''' (Chp 12 R plots from R_basics)
 
-===Difficulties===
+; Histogram with stripchart (https://imgur.com/TGariVS)
+<pre>
+info <- hist(x, breaks=5)
+# add a stripchart() of the actual values
+stripchart(x, pch="|", add=TRUE, col="red3", xlim=c(-3, 3), at=-0.5)
+</pre>
+
+; color name to RGB
+: extra tip for pleasing palette: https://color.adobe.com/create/color-wheel
+<pre>
+rgb(t(col2rgb("red"))/255)        # "#FF0000"
+
+plot(x,y, pch = 19, col = "#EE3A8C12") # Alpha at ~ 10% ; last 2 digits of color code defaults to FF for solid
+</pre>
 
 ----
 
