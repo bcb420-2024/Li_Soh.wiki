@@ -34,7 +34,29 @@ Layout of Docker (Isserlin 2024): [[https://imgur.com/a/5mYS2A3]]
 * <Code>help(fx)</code> == <code>?fx</code>
 * If unsure about the fx name, use <code>??fx</code> OR <code>apropos("<regex of fx name>")</code> {Note: apropos is '''NOT''' case-sensitive}
 * regex: <code> ^, $,%in%, [], ~</code>
-* 
+* Reviewed simple histogram plot 
+<pre>
+stripes <- c("red", "grey")
+hist(rnorm(200), col=stripes)
+</pre>
+
+====1.4 R scalars & Vectors====
+* Normally, numbers are stored as floating point, unless specified like <code>3L</code>
+* x==y is not the same as identical(x,y) {== value equality, identical() type equality}
+* '''scalars are just vector with length 1'''
+* <code>arr[-(1:4)]</code> first four elements removed from array
+* use vectorized operations when possible
+* Creating matrix
+<pre>
+a <- 1:12
+dim(a) <- c(2,6) #row, column, number of matrix, etc...
+
+#if we have two vectors
+a <- 1:12
+b <- 11:22
+c <- rbind(a,b) #2 rows
+d <- cbind(a,b) #2 columns
+</pre>
 
 
 
