@@ -7,6 +7,8 @@
 Already installed R & Rstudio.
 ====Docker====
 Already installed Docker.
+# Pull the docker image {{code|inline=y|bcb420-base-image}} from https://hub.docker.com/r/risserlin/bcb420-base-image
+# 
 ; Container
 : Environment-independent software that has all the necessary codes & dependencies to run the program. 
 : Instance of an image (ie 1 image can have multiple containers)
