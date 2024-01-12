@@ -132,6 +132,8 @@ a <- character()
 a <- rep(item, numRep)
 </pre>
 
+====1.7 R Plots====
+
 
 
 ===Difficulties===
