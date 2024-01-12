@@ -46,7 +46,7 @@ hist(rnorm(200), col=stripes)
 * '''scalars are just vector with length 1'''
 * <code>arr[-(1:4)]</code> first four elements removed from array
 * use vectorized operations when possible
-* Creating matrix
+; Creating matrix
 <pre>
 a <- 1:12
 dim(a) <- c(2,6) #row, column, number of matrix, etc...
