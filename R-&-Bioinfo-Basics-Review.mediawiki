@@ -140,7 +140,7 @@ a <- rep(item, numRep)
 
 ----
 
-==Bioinfo Basics Review==
+==2 Bioinfo Basics Review==
 
 ----
 
