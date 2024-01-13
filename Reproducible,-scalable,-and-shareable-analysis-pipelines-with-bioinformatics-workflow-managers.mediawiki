@@ -1,0 +1,24 @@
+; Date accessed
+: 20240102
+
+==1 Summary==
+
+Reproducible, scalable, and shareable analysis pipelines in bioinformatics are achieved through the use of workflow managers. These tools help organize and automate complex analyses, ensuring consistency and transparency. Key features include:
+
+* '''Reproducibility''': Workflow managers enable the creation of detailed and documented pipelines, ensuring that analyses can be precisely replicated. This is crucial for validating results and building upon existing work.
+
+* '''Scalability''': These tools facilitate the handling of large datasets and computational tasks by efficiently distributing work across computing resources. This scalability is essential for handling diverse and substantial bioinformatics data.
+
+* '''Shareability''': Bioinformatics workflow managers make it easy to share analysis pipelines with others. This promotes collaboration, accelerates research, and allows researchers to benefit from established workflows.
+
+; Conclusion
+: Workflow managers enables streamlined workflow analysis, optimizing resource management and reproducibility. Community-led pipelines will be crucial for the development of best-practice pipelines. Benchmarking studies will be need to be conducted to evaluate these increasing numbers of pipelines published.
+
+
+==2 Key figures==
+; Example of an analysis workflow using traditional pipeline vs workflow manager
+: https://imgur.com/2vvFsdg
+
+; Table of top workflow managers with their respective bioinfo pipeline
+: https://imgur.com/6gB3POv
+
