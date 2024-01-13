@@ -160,6 +160,36 @@ rgb(t(col2rgb("red"))/255)        # "#FF0000"
 plot(x,y, pch = 19, col = "#EE3A8C12") # Alpha at ~ 10% ; last 2 digits of color code defaults to FF for solid
 </pre>
 
+; Sample Plot with additional xy axis limit, labelling, main title, & grid (https://imgur.com/a/z5Ym7qQ)
+<pre>
+
+plot(x,y, xlab="rnorm(n)",
+          ylab="x^3 * 0.25 + rnorm(n, sd=0.75)",
+          xlim=c(-4, 4), 
+          ylim=c(10, -10)
+          cex.main=1.3,
+          main="Sample\nPlot",
+          cex.sub=0.75,
+          col.sub="grey",
+          sub="Scatterplot of noisy 3d-degree polynomial"
+          )
+grid()
+</pre>
+
+* Useful plotting functions/ packages
+** abline()
+** segments()
+** lines()
+** arrows()
+** curves()
+** rect()
+** polygon()
+** graphics
+** grid
+** lattice
+** hexbin
+** ggplot2
+
 ----
 
 ==2 Bioinfo Basics Review==
