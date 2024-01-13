@@ -17,8 +17,8 @@ Reproducible, scalable, and shareable analysis pipelines in bioinformatics are a
 
 ==2 Key figures==
 ; Example of an analysis workflow using traditional pipeline vs workflow manager
-: https://imgur.com/2vvFsdg
+: [https://imgur.com/2vvFsdg]
 
 ; Table of top workflow managers with their respective bioinfo pipeline
-: https://imgur.com/6gB3POv
+: [https://imgur.com/6gB3POv]
 
