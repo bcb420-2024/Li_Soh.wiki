@@ -193,6 +193,18 @@ grid()
 ----
 
 ==2 Bioinfo Basics Review==
+<blockquote>
+; Objective
+* Review common bioinformatic databases and tools
+* Review a common bioinformatic pipeline (eg for DGE analysis)
+</blockquote>
+
+====2.1 Data Integration====
+* RefSeq combines identical sets of sequences into one identifier
+* Data integration project:
+** Ensembl by EBI for Model Organism Genome Data(+ BioMart for data mining)
+** UnitProtKB by EBI
+** Entrez by NCBI (API included)
 
 ----
 
