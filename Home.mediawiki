@@ -9,7 +9,7 @@ You can reach me at lq.soh@mail.utoronto.ca
 ==Journal==
 # Basics
 ## [[Account Setup]]
-## [[R & Bioinfo Basics Review]]
+## [[Docker Set Up and R & Bioinfo Basics Review]]
 # Literature Review (Notes taken on Google Form)
 ## [[The five pillars of computational reproducibility: bioinformatics and beyond]]
 ## [[Reproducible, scalable, and shareable analysis pipelines with bioinformatics workflow managers]]
