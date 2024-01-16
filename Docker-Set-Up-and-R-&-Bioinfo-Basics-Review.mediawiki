@@ -206,6 +206,23 @@ grid()
 ** UnitProtKB by EBI
 ** Entrez by NCBI (API included)
 
+'''BIN-Data_integration.R by Boris Steipe'''
+; Identifier mapping
+* POST request (R list) to UniProt API
+* GET response with '''jobID'''
+* Check if the server is done with my job
+** If TRUE: get the job result URL
+** If FALSE:  wait and check again
+* Retrieve result
+* Parse result into readable format (R data.frame)
+
+'''bioMart'''
+
+
+====2.2 Expression Analysis====
+
+
+
 ----
 
 ==Misc==
