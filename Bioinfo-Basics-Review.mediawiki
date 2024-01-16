@@ -37,6 +37,7 @@
 * Caching results of previous runs/ submits to save resource & time
 * data.frames obtained from getSequence() can be exported to FASTA files using exportFASTA()
 
+----
 
 ====2.2 Expression Analysis====
 ; The Workflow
@@ -48,6 +49,7 @@
 
 
 ----
+
 
 ==Misc==
 * Thus far, knowing gene sequence =/= predicting protein fx, PPI, structural framework etc
