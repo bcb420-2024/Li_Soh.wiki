@@ -206,7 +206,7 @@ grid()
 ** UnitProtKB by EBI
 ** Entrez by NCBI (API included)
 
-'''BIN-Data_integration.R by Boris Steipe'''
+=====:green_circle: 2.1.1 BIN-Data_integration.R by Boris Steipe=====
 ; Identifier mapping
 * POST request (R list) to UniProt API
 * GET response with '''jobID'''
@@ -216,11 +216,29 @@ grid()
 * Retrieve result
 * Parse result into readable format (R data.frame)
 
-'''bioMart'''
+=====:green_circle: 2.1.2 bioMart</span>=====
+
+; select Ensembl BioMart database & dataset
+* ensembl = useEnsembl(biomart="", dataset="") or useEnsemblGenomes(biomart="", dataset="")
+
+; Built biomaRt query
+* getBM(attributes=c(""), filters=c(""), values=list(value for each filter), mart=ensembl); getGene(); getSequence();
+* If unsure of attributes or filters, eg use listAttributes() or searchAttributes(mart=ensembl, pattern="<regex>"), searchFilterOptions(mart=ensembl,filter="",pattern="<regex>"),
+* select(mart=ensembl, keys=, columns=c(""), keytype=c("")）{wrapper for getBM() where columns is attributes, keytype is filters, values is keys}
+
+
+; Result Caching
+* Caching results of previous runs/ submits to save resource & time
+* data.frames obtained from getSequence() can be exported to FASTA files using exportFASTA()
 
 
 ====2.2 Expression Analysis====
-
+; The Workflow
+: Collect data &rarr; Normalize &rarr; Calc Log-Ratio &rarr; eval stat sig &rarr; annotate &rarr; interpret
+* Normalize for gene size and library depth 
+* RPKM/ FPKM = (10^9*C)/(N*L) {Note: for measuring gene count within sample; NOT FOR DE Analysis & between sample}
+* '''NOTE''': DESeq uses raw count, not normalized count
+* 
 
 
 ----
