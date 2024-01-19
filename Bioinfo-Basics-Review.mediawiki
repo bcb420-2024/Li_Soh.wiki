@@ -54,6 +54,38 @@
 *# Hierarchical clustering and heatmap
 *# GEO2R for analysis and gene discovery
 
+; Visualization of GEO2R-generated DEG results
+* '''Volcano plot''': stat sig v fold change; for single contrast (sm1 v sm2)
+* '''MD plot''': fold change v expression value/ intensity; for single contrast (sm1 v sm2) (Q: when to use volcano vs MD)
+* '''UMAP''': Dim reduc technique; sample grouping/ relatedness (Q: clustering?)
+* '''Venn Diagram''': visualize overlap in significant genes b/w '''multiple contrast'''
+* '''Boxplot''': determine if samples are suitable for DEA; if values not median-centered, then need normalization
+* '''Expression Density''': determine if samples have similar distribution (similar usage case to boxplot)
+* '''Adj P-val histogram''': dist of p-val in the overall results
+* '''Moderated t-statistic qq-plot''': Assess quality of limma test results; check if the sample follows expected dist
+* '''Mean-variance trend''': determine if there's a variance pattern as mean expression increases; sigma v mean expression
+
+; Looking at the differential expression of Mbp1 and its target genes using GEO tools
+# Search <code>"cell cycle"[ti] AND "saccharomyces cerevisiae"[organism]</code> on GDS search bar
+# Select the dataset of interest [https://www.ncbi.nlm.nih.gov/sites/GDSbrowser?acc=GDS2347 GDS2347]
+# Search its GSE [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE3635 GSE3635]
+# Compare two+ groups of Samples to identify DEG with GEO2R
+## Define groups of samples (at least 2 groups): 6 groups of 2
+## Confirm '''Value Distributions''' are unbiased
+## Look at [https://imgur.com/q2B0ftj DEG table] (top 250)
+## Plots: https://imgur.com/PMGDbW4 
+# Analyze table
+## Top hits: histone core for chromatin assembly; GAS for cell wall assembly; Protein kinase that regular morphogenesis checkpoint (Conclusion: all somewhat related to cell cycle)
+## These genes are known to be diff expr in cell-cycle as target gene: DSE1❌ , DSE2❌ , ERF3❌, HTA2✅ , HTB2✅, GAS3✅, Mbp1 ❌. Swi6 ❌ 
+## Mathematical Diff Expr & Context-specific (eg Cell-cycle dependent) Expression '''do not''' overlap completely.
+# Rerun GEO2R w two groups of 4 based on cell-cycle context
+## Plots: https://imgur.com/9tKQ2ju
+## Are these genes present: DSE1❌ , DSE2❌ , ERF3❌, HTA2✅ , HTB2✅, GAS3✅, Mbp1 ✅, Swi6 ❌ 
+# Maybe we can group based on similar GEO profiles of known co-expressed/ related genes for better result? [https://www.ncbi.nlm.nih.gov/geoprofiles/?term=(Mbp1+OR+Swi6+OR+Swi4+OR+Nrm1+OR+Cln1+OR+Clb6+OR+Act1+OR+Alg9)+AND+GSE3635]
+## Mbp1 [https://imgur.com/uduTpOT GEO profile]
+## Assuming Cell cycle is 60m, Mbp1 expression is active at 20m, 40m, 90m, 100m, & 120m. There is somewhat weak evidence that it is expressed for cell cycle peak.
+
+
 
 
 
