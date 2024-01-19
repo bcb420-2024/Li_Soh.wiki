@@ -66,7 +66,7 @@
 * '''Mean-variance trend''': determine if there's a variance pattern as mean expression increases; sigma v mean expression
 
 ; Looking at the differential expression of Mbp1 and its target genes using GEO tools
-# Search <pre>"cell cycle"[ti] AND "saccharomyces cerevisiae"[organism]</pre> on GDS search bar
+# Search <blockquote>"cell cycle"[ti] AND "saccharomyces cerevisiae"[organism]</blockquote> on GDS search bar
 # Select the dataset of interest [https://www.ncbi.nlm.nih.gov/sites/GDSbrowser?acc=GDS2347 GDS2347]
 # Search its GSE [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE3635 GSE3635]
 # Compare two+ groups of Samples to identify DEG with GEO2R
