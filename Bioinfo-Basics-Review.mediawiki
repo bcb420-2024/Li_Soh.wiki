@@ -22,7 +22,7 @@
 * Retrieve result
 * Parse result into readable format (R data.frame)
 
-=====:green_circle: 2.1.2 bioMart</span>=====
+=====:green_circle: 2.1.2 bioMart=====
 
 ; select Ensembl BioMart database & dataset
 * ensembl = useEnsembl(biomart="", dataset="") or useEnsemblGenomes(biomart="", dataset="")
@@ -46,6 +46,15 @@
 * RPKM/ FPKM = (10^9*C)/(N*L) {Note: for measuring gene count within sample; NOT FOR DE Analysis & between sample}
 * '''NOTE''': DESeq uses raw count, not normalized count
 * <code>Limma</code> uses linear model for normalization & is better at finding accurate DE genes; <code>edgeR</code> uses negative-binomial generalized linear model and outputs more DE genes
+
+=====:green_circle: 2.2.1 Discovering Differential Expressed Genes=====
+* Evaluating Differential Expression via [https://imgur.com/W6tFa2u M/A plots] (Steipe, BIN-EXPR-DE.pdf) 
+* log-transform data to have better visualization of increase/ decrease in expression
+* How to know which genes are '''differentially expressed'''?
+*# Hierarchical clustering and heatmap
+*# GEO2R for analysis and gene discovery
+
+
 
 
 ----
