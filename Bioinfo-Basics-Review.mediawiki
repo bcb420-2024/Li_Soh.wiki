@@ -92,7 +92,7 @@
 ----
 
 
-==Misc==
+==Miscellaneous==
 * Thus far, knowing gene sequence =/= predicting protein fx, PPI, structural framework etc
 * Journal Subscription
 ** Already subscribed to NAR, Nature
@@ -100,3 +100,38 @@
 ** Check out [https://bioinformatics.ca/ bioinformatics.ca] and [https://www.iscb.org/ ISCB]
 ; GWAS (Genome-wide Assoc Study)
 : Compare genome from different people to find genetic markers (eg SNP, STR etc)
+
+; Common Bioinformatic File Types (from  [https://www.youtube.com/watch?v=fQqhKOtostg OGGY INFORMATICS]
+# FASTA (.fasta or .fa)
+#* 2 elements (description, nucleotide/AA seq)
+#* can have multiple sequences
+# FASTQ (.fastq or .fq)
+#* store high-throughput sequencing reads
+#* 4 elements (desc, seq, +, quality score)
+#* Q score based on Phred Quality Score --> ASCII quality score code used in FASTQ
+# SAM (.sam) vs BAM (.bam) vs CRAM (.cram)
+#* store sequence aligned to a reference genome
+#* text-based format (SAM) vs binary format (BAM & CRAM)
+#* CRAM is more compressed than BAM, but need an external file to be able to read it (as it only stores the difference b/w seq & ref)
+# VCF (.vcf)
+#* store genetic variation data
+#* Contains: metadata, header for column names, and multiple rows of variants
+# GFF vs GTF
+#* annotating genomes (describing genomic features like exons, introns etc)
+# BED (.bed)
+#* ddescribe genomic features (like positions of genes in a sequence)
+#* for genome browser tool
+#* contain: chromosome name, start, end, [gene names, score, ...]
+#* useful for representing gene '''regions of interest'''
+# PDB (.pdb)
+#* textual format for 3D structural data (protein or nucleic acids)
+#* has XYZ coordinates of each atom (and molecules linked to the molecule)
+# MAF (.maf)
+#* for comparative genomics
+#* present multiple sequence alignment of genomic sequence
+#* arrange seq to identify regions of similarity
+# GAF (.gaf)
+#* For '''Gene Ontology''' projects (annotation of genes with GO terms)
+
+{{CY-BY}}
+
