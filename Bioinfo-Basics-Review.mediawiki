@@ -101,7 +101,8 @@
 ; GWAS (Genome-wide Assoc Study)
 : Compare genome from different people to find genetic markers (eg SNP, STR etc)
 
-====Common Bioinformatic File Types (from  [https://www.youtube.com/watch?v=fQqhKOtostg OGGY INFORMATICS])====
+====Common Bioinformatic File Types==== 
+; from  [https://www.youtube.com/watch?v=fQqhKOtostg OGGY INFORMATICS]
 # FASTA (.fasta or .fa)
 #* 2 elements (description, nucleotide/AA seq)
 #* can have multiple sequences
