@@ -14,5 +14,9 @@ You can reach me at lq.soh@mail.utoronto.ca
 # Literature Review (Notes taken on Google Form)
 ## [[The five pillars of computational reproducibility: bioinformatics and beyond]]
 ## [[Reproducible, scalable, and shareable analysis pipelines with bioinformatics workflow managers]]
+## [[RNA sequencing: the teenage years]]
+# Assignment 1: Data set selection & Initial Processing
+## [[Finding Dataset of Interest]]
+
 
 {{CC-By}}
