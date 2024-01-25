@@ -21,3 +21,4 @@ Entrez Search Entry: <br>
 * [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE225356 Immunoproteasome function maintains oncogenic gene expression in KMT2a-rearranged leukemia [RNA-seq II]]
 * [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE247025 8-Cl-Ado and 8-NH2-Ado Synergize with Venetoclax to Target the Methionine-MAT2A-SAM Axis in Acute Myeloid Leukemia]
 * [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE216017 Systematic characterization of the HOXA9 downstream targets in MLL-r leukemia by non-coding CRISPR screens [RNA-Seq]]
+* [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE239960 Immunoproteasome function maintains oncogenic gene expression in KMT2a-rearranged leukemia [RNA-seq II]] <b>PROMISING</b>
