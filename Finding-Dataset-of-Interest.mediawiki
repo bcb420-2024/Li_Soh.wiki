@@ -1,0 +1,23 @@
+==1 Finding Dataset==
+<blockquote>
+; Objective
+* Trying to find a dataset of interest 
+</blockquote>
+
+====1.1 Dataset Requirement====
+I want to focus on acute myeloid leukemia.
+
+* Human
+* rnaSeq data via HTS
+* Should have sample size greater than 5, ideally > 20
+* Published Recently (within last 5 yrs preferably)
+Entrez Search Entry: <br>
+<code>
+("leukemia, myeloid, acute"[MeSH Terms] OR acute myeloid leukemia[All Fields]) AND ("Homo sapiens"[Organism] AND "Expression profiling by high throughput sequencing"[Filter] AND ("2020/01/01"[PDAT] : "3000/12/31"[PDAT]) AND ("5"[n_samples] : "1000"[n_samples]) AND "TXT"[Supplementary Files])
+</code>
+
+; Potential Datasets
+* [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE163137 Transcriptional regulation of hematopoietic stem cell progenitors and acute myeloid leukemia by the IRE1a-XBP1 pathway [overexpression]]
+* [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE225356 Immunoproteasome function maintains oncogenic gene expression in KMT2a-rearranged leukemia [RNA-seq II]]
+* [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE247025 8-Cl-Ado and 8-NH2-Ado Synergize with Venetoclax to Target the Methionine-MAT2A-SAM Axis in Acute Myeloid Leukemia]
+* [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE216017 Systematic characterization of the HOXA9 downstream targets in MLL-r leukemia by non-coding CRISPR screens [RNA-Seq]]
