@@ -25,8 +25,12 @@ Entrez Search Entry: <br>
 * [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE216017 Systematic characterization of the HOXA9 downstream targets in MLL-r leukemia by non-coding CRISPR screens [RNA-Seq]] <b>PROMISING</b>
 * [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE239960 Optimization of a universal allogeneic CAR-T cells combining CRISPR and transposon-based technologies for treatment of Acute Myeloid Leukemia] <b>PROMISING</b>
 
-====1.2 Final selection of dataset & its content====
-'''Title''': Immunoproteasome function maintains oncogenic gene expression in KMT2A-complex driven leukemia
-'''Superseries''': [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE225391 Link]
-'''Subseries(RNA-seq II)''': [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE225356 Link]
-'''PubMed Article''': [https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10694946/ Link] 
+----
+
+====1.2 Final selection of my dataset & its content====
+'''Title''': Immunoproteasome function maintains oncogenic gene expression in KMT2A-complex driven leukemia <br>
+'''Superseries''': [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE225391 Link] <br>
+'''Subseries(RNA-seq II)''': [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE225356 Link] <br>
+'''PubMed Article''': [https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10694946/ Link] <br>
+
+
