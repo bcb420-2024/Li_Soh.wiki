@@ -9,79 +9,79 @@
 * main sequencing technology: Illumina, PacBio, ONT
 
 ====1.1 RNA-seq Library Prep====
-1. **Origins and Limitations of RNA-seq:**
+1. '''Origins and Limitations of RNA-seq:'''
    - Developed for polyadenylated transcripts from expressed-sequence tag and microarray studies.
    - Next-generation sequencing exposed limitations not apparent in microarray data.
 
-2. **Advances in Library Preparation:**
+2. '''Advances in Library Preparation:'''
    - Major advances followed the initial RNA-seq publication.
    - Techniques like RNA fragmentation before cDNA synthesis and strand-specific library preparation addressed biases.
 
-3. **Key Protocol Modifications:**
+3. '''Key Protocol Modifications:'''
    - Oligo-dT enrichment alternatives, 3ʹ and 5ʹ end selection, UMIs for duplicate differentiation, and improved library prep for degraded RNA.
 
-4. **Moving Beyond Poly(A) Enrichment:**
+4. '''Moving Beyond Poly(A) Enrichment:'''
    - Majority of RNA-seq data from oligo-dT-enriched mRNA.
    - Non-coding RNAs, like miRNAs, require alternative methods.
    - Choice between oligo-dT and rRNA depletion methods for mRNA-seq or WTA.
 
-5. **Whole Transcriptome Amplification (WTA):**
+5. '''Whole Transcriptome Amplification (WTA):'''
    - WTA suitable for coding and some non-coding RNAs.
    - Compatible with degraded samples through poly(A) tail separation.
    - Various methods for ribosomal RNA removal, including pull-out and RNase H.
 
-6. **Considerations for DGE Experiments:**
+6. '''Considerations for DGE Experiments:'''
    - Users choose between oligo-dT and rRNA depletion methods based on previous usage.
    - Considerations for degraded samples: WTA detects more transcripts but at higher cost.
 
-7. **Enriching 3ʹ Ends for Tag RNA-seq:**
+7. '''Enriching 3ʹ Ends for Tag RNA-seq:'''
    - Focus on 3ʹ ends reduces required reads, lowering costs and allowing more samples.
    - Enables poly(A) site determination for transcripts undergoing APA.
 
-8. **Alternative Polyadenylation (APA) Analysis:**
+8. '''Alternative Polyadenylation (APA) Analysis:'''
    - APA generates isoforms with distinct 3ʹ UTR lengths.
    - Methods like PAS-seq and TAIL-seq enrich 3ʹ ends for APA investigation.
 
-9. **Enriching 5ʹ Ends for Transcription Start-Site Mapping:**
+9. '''Enriching 5ʹ Ends for Transcription Start-Site Mapping:'''
    - CAGE and RAMPAGE methods enrich 5ʹ capped RNAs for promoter and TSS identification.
    - Consideration of false-positive TSS peaks with 5ʹ end sequencing alone.
 
-10. **Unique Molecular Identifiers (UMIs):**
+10. '''Unique Molecular Identifiers (UMIs):'''
     - Address PCR duplicate issue in RNA-seq data.
     - Random UMIs added to cDNA allow identification and removal of technical duplicates.
     - Improve statistical analysis and are crucial in single-cell RNA-seq.
 
-11. **Improving Analysis of Degraded RNA:**
+11. '''Improving Analysis of Degraded RNA:'''
     - Adaptations in library preparation enhance analysis of low-quality or degraded RNA.
     - Methods like RNase H and RNA exome perform well in comparison studies.
     - Important for potential diagnostic applications using RNA-seq.
 
 ====1.2 RNA-Seq Experiment Design Practice====
-1. **Importance of Careful Design:**
+1. '''Importance of Careful Design:'''
    - Essential for obtaining high-quality and biologically meaningful bulk DGE RNA-seq data.
    - Considerations: level of replication, sequencing read depth, and choice between single- or paired-end sequencing.
 
-2. **Replication and Experimental Power:**
+2. '''Replication and Experimental Power:'''
    - Sufficient biological replicates crucial for capturing biological variability.
    - Outlier identification and removal/down-weighting enhance quantitative analysis confidence.
    - Optimal number of replicates determined by factors like effect size, within-group variation, and acceptable false-positive rates.
 
-3. **Optimal Read Depth:**
+3. '''Optimal Read Depth:'''
    - Generally accepted read depths of 10–30 million reads per sample for eukaryotic genomes in bulk RNA DGE experiments.
    - As few as 1 million reads per sample may provide similar transcript abundance estimates for highly expressed genes.
    - Validation of read depth estimate through saturation curves and distribution of reads among samples.
 
-4. **Multiplexing and Pooled Sequencing:**
+4. '''Multiplexing and Pooled Sequencing:'''
    - Multiplexing samples into a single 'pooled' sequencing library is standard practice.
    - Total reads determined by multiplying the number of samples by desired read depth.
    - Careful measurement of library concentration and verification of low variance before sequencing run.
 
-5. **Choosing Parameters: Read Length and Single-End or Paired-End Sequencing:**
+5. '''Choosing Parameters: Read Length and Single-End or Paired-End Sequencing:'''
    - Sequencing read length impact on data usefulness; longer reads beneficial for qualitative RNA-seq assays.
    - Single-end versus paired-end sequencing choice depends on coverage needs and cost considerations.
    - For DGE analysis, single-end sequencing often sufficient, with paired-end sequencing advantageous for alternative-exon quantification and de novo transcript discovery.
 
-6. **Cost Considerations in Sequencing Technology:**
+6. '''Cost Considerations in Sequencing Technology:'''
    - Choice between single-end and paired-end sequencing often based on cost and available technology.
    - Before Illumina NovaSeq, single-end sequencing generally cost less per million reads, allowing higher replication or read depth for the same cost.
    - Increased read depth more impactful on sensitivity than obtaining longer or paired-end reads.
