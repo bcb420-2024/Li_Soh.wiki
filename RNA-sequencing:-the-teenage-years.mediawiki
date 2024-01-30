@@ -107,10 +107,10 @@
 
 ==3 Key figures==
 ; library-prep methods comparison
-: (https://imgur.com/rhenasp)
+: [https://imgur.com/rhenasp]
 ; short-read cDNA vs long-read cDNA vs long-read RNA (pros & cons & applications)
-: (https://imgur.com/vCS4Mil)
+: [https://imgur.com/vCS4Mil]
 ; RNA-seq data analysis workflow for DGE
-: (https://imgur.com/Wdsgb46)
+: [https://imgur.com/Wdsgb46]
 
 
