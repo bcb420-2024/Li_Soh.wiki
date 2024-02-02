@@ -39,13 +39,13 @@ Entrez Search Entry: <br>
 '''Subseries(RNA-seq I)''': [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE225315 GSE225315] <br>
 '''PubMed Article''': [https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10694946/ PMC10694946] <br>
 
-'''Published Date''': Dec 4, 2023 ⭕ 
-'''Number of Samples''': 43 (Superseries), 11 (Subseries) ⭕ 
-'''Number of Replicates''': approx. 3-4 Replicates for each condition ⭕ 
-'''Number of Conditions''': 4 (DMSO [ctrl], MI-503 [Exp1], PR-957 [Exp2], MI-503 + PR-957 [Exp3]) ⭕ 
-'''Mapped to unique human gene identifiers''': ❓ 
-'''Mature Platforms Used''': NextSeq 550 (GPL21697), Illumina NovaSeq 6000 (GPL24676) ⭕ 
-'''Coverage''': ❓ 
+'''Published Date''': Dec 4, 2023 ⭕ <br>
+'''Number of Samples''': 43 (Superseries), 11 (Subseries) ⭕ <br>
+'''Number of Replicates''': approx. 3-4 Replicates for each condition ⭕ <br>
+'''Number of Conditions''': 4 (DMSO [ctrl], MI-503 [Exp1], PR-957 [Exp2], MI-503 + PR-957 [Exp3]) ⭕ <br>
+'''Mapped to unique human gene identifiers''': ❓ <br>
+'''Mature Platforms Used''': NextSeq 550 (GPL21697), Illumina NovaSeq 6000 (GPL24676) ⭕ <br>
+'''Coverage''': ❓ <br>
 
 ----
 
