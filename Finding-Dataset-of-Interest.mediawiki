@@ -34,5 +34,20 @@ Entrez Search Entry: <br>
 '''Subseries(RNA-seq I)''': [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE225315 GSE225315] <br>
 '''PubMed Article''': [https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10694946/ PMC10694946] <br>
 
+----
 
+====1.3 Brief Overview of the Research====
+Key Points:
+
+1. Leukemias with translocations involving chromosome 11q23, specifically rearrangements of the KMT2A gene, have a poor prognosis due to aberrant regulation of the epigenetic landscape.
+
+2. Direct targeting of KMT2A-fusions has been challenging, but recent research suggests successful indirect targeting of KMT2A-associated protein-chromatin complexes, particularly Dot1L and Menin.
+
+3. Leukemias with KMT2A rearrangements and NPM1 mutations exhibit a dependency on immunoproteasome function, specifically the catalytic subunit PSMB8.
+
+4. Brain Abundant Membrane Attached Signal Protein 1 (BASP1) is identified as a transcriptional repressor of KMT2A- and NPM1c-target genes, increasing in abundance upon inhibition of immunoproteasome function.
+
+5. Combined targeting of PSMB8 and Menin shows synergistic anti-proliferative effects, eradicates KMT2A-r leukemia in patient-derived xenografts, and prevents the development of resistance to Menin inhibitors in AML.
+
+----
 
