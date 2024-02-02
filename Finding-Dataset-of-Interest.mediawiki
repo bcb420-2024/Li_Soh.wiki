@@ -11,6 +11,11 @@ I want to focus on acute myeloid leukemia.
 * rnaSeq data via HTS
 * Should have sample size greater than 5, ideally > 20
 * Published Recently (within last 5 yrs preferably)
+* Good coverage
+* Sufficient number of replicates (ideally >6)
+* Collected under interesting conditions?
+* Contains >= 2 conditions
+* Mapped to unique human gene identifiers
 Entrez Search Entry: <br>
 <code>
 ("leukemia, myeloid, acute"[MeSH Terms] OR acute myeloid leukemia[All Fields]) AND ("Homo sapiens"[Organism] AND "Expression profiling by high throughput sequencing"[Filter] AND ("2020/01/01"[PDAT] : "3000/12/31"[PDAT]) AND ("5"[n_samples] : "1000"[n_samples]) AND "TXT"[Supplementary Files])
@@ -33,6 +38,14 @@ Entrez Search Entry: <br>
 '''Subseries(RNA-seq II)''': [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE225356 GSE225356] <br>
 '''Subseries(RNA-seq I)''': [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE225315 GSE225315] <br>
 '''PubMed Article''': [https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10694946/ PMC10694946] <br>
+
+'''Published Date''': Dec 4, 2023 ⭕ 
+'''Number of Samples''': 43 (Superseries), 11 (Subseries) ⭕ 
+'''Number of Replicates''': approx. 3-4 Replicates for each condition ⭕ 
+'''Number of Conditions''': 4 (DMSO [ctrl], MI-503 [Exp1], PR-957 [Exp2], MI-503 + PR-957 [Exp3]) ⭕ 
+'''Mapped to unique human gene identifiers''': ❓ 
+'''Mature Platforms Used''': NextSeq 550 (GPL21697), Illumina NovaSeq 6000 (GPL24676) ⭕ 
+'''Coverage''': ❓ 
 
 ----
 
