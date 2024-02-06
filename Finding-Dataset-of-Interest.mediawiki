@@ -65,9 +65,14 @@ Key Points:
 Keywords:
 ; MLL
 : Mixed Lineage Leukemia, also known as KMT2A, HRX, or ALL1, is an agressive subtype of leukemia characterized by expr of fusion gene involving histone methyltransferase and fusion partners.
-
-
-; 
+; PSMB8
+: same name as LMP7; catalytic subunit of an immProt to cleav
+; BM
+: Bone Marrow
+; KRAS
+: gene implicated in controlling cell growth and cell survival
+; MOL-13
+: a AML cell line [https://www.dsmz.de/collection/catalogue/details/culture/ACC-554 dsmz]
 
 Key Figures:
 
