@@ -63,6 +63,7 @@ Key Points:
 5. Combined targeting of PSMB8 and Menin shows synergistic anti-proliferative effects, eradicates KMT2A-r leukemia in patient-derived xenografts, and prevents the development of resistance to Menin inhibitors in AML.
 
 Keywords:
+<blockquote>
 ; MLL
 : Mixed Lineage Leukemia, also known as KMT2A, HRX, or ALL1, is an agressive subtype of leukemia characterized by expr of fusion gene involving histone methyltransferase and fusion partners.
 ; PSMB8
@@ -73,6 +74,15 @@ Keywords:
 : gene implicated in controlling cell growth and cell survival
 ; MOL-13
 : a AML cell line [https://www.dsmz.de/collection/catalogue/details/culture/ACC-554 dsmz]
+; PR-957
+: selective inhibitor of immProt subunit
+; MI-503
+: small molecule inhibitor of menin-MLL interaction
+; DMSO
+: control; vehicle for drug delivery
+; Revumenib
+: menin-inhibitor drug
+</blockquote>
 
 Key Figures:
 
@@ -80,12 +90,11 @@ Key Figures:
 [[https://github.com/bcb420-2024/Li_Soh/blob/main/img/pmc_fig1.jpg]]<br>
 ; Fig2
 [[https://github.com/bcb420-2024/Li_Soh/assets/73536862/f42f82b4-c0c4-4bf3-acec-c6a2b88be82e.jpg]]
+; Fig 5
+: [[https://github.com/bcb420-2024/Li_Soh/assets/73536862/0fb74bb9-3124-4f92-84b3-fa5bc2974237.jpg]]
 ; Fig 6
 [[https://github.com/bcb420-2024/Li_Soh/assets/73536862/074f3e9f-8444-4a84-958f-e7c874679ef3.jpg]]
-
-
-
-
+; Fig 8
+[[https://github.com/bcb420-2024/Li_Soh/assets/73536862/1b875ed5-9fe4-491e-84bc-6222ffaaf06b.jpg]]
 
 ----
-
