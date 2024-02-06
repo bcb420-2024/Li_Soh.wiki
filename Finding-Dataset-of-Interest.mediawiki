@@ -62,5 +62,10 @@ Key Points:
 
 5. Combined targeting of PSMB8 and Menin shows synergistic anti-proliferative effects, eradicates KMT2A-r leukemia in patient-derived xenografts, and prevents the development of resistance to Menin inhibitors in AML.
 
+Key Figures:
+
+https://github.com/bcb420-2024/Li_Soh/blob/main/img/pmc_fig1.jpg
+
+
 ----
 
