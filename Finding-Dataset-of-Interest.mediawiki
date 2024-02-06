@@ -35,7 +35,7 @@ Entrez Search Entry: <br>
 ====1.2 Final selection of my dataset & its content====
 '''Title''': Immunoproteasome function maintains oncogenic gene expression in KMT2A-complex driven leukemia <br>
 '''Superseries''': [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE225391 GSE225391] <br>
-'''Subseries(RNA-seq II)''': [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE225356 GSE225356] <br>
+'''Subseries(RNA-seq II)''': [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE225356 GSE225356] ◀️ '''selected series to work with for Assignment #1 <br>
 '''Subseries(RNA-seq I)''': [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE225315 GSE225315] <br>
 '''PubMed Article''': [https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10694946/ PMC10694946] <br>
 
