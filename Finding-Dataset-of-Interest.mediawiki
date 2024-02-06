@@ -71,8 +71,12 @@ Keywords:
 
 Key Figures:
 
-[[https://github.com/bcb420-2024/Li_Soh/blob/main/img/pmc_fig1.jpg]]
-[[https://github.com/bcb420-2024/Li_Soh/assets/73536862/f42f82b4-c0c4-4bf3-acec-c6a2b88be82e]]
+; Fig1
+[[https://github.com/bcb420-2024/Li_Soh/blob/main/img/pmc_fig1.jpg]]<br>
+; Fig2
+[[https://github.com/bcb420-2024/Li_Soh/assets/73536862/f42f82b4-c0c4-4bf3-acec-c6a2b88be82e.jpg]]
+
+
 
 
 
