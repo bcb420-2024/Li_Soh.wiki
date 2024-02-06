@@ -62,9 +62,17 @@ Key Points:
 
 5. Combined targeting of PSMB8 and Menin shows synergistic anti-proliferative effects, eradicates KMT2A-r leukemia in patient-derived xenografts, and prevents the development of resistance to Menin inhibitors in AML.
 
+Keywords:
+; MLL
+: Mixed Lineage Leukemia, also known as KMT2A, HRX, or ALL1, is an agressive subtype of leukemia characterized by expr of fusion gene involving histone methyltransferase and fusion partners.
+
+
+; 
+
 Key Figures:
 
 https://github.com/bcb420-2024/Li_Soh/blob/main/img/pmc_fig1.jpg
+
 
 
 ----
