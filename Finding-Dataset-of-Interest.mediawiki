@@ -98,3 +98,23 @@ Key Figures:
 [[https://github.com/bcb420-2024/Li_Soh/assets/73536862/1b875ed5-9fe4-491e-84bc-6222ffaaf06b.jpg]]
 
 ----
+
+====1.4 Initial Assessment of the Dataset and Data Cleaning====
+# Created an R project <code>Asgmt 1.rproj</code>
+# Created an R notebook <code>Asgmt 1.rmd</code>
+
+; Data Assessment
+# ✅ GSE Summary
+# ✅Info about Platform
+# ✅Info about the sample's data processing
+# ✅View the supplementary files and choose a dataset for downstream cleaning and analysis
+# ✅Read data into r dataframe
+# ✅Verify the data and check for issues like gene coverage and sample size
+# Collate important annotation
+# Clean sample description for more effective downstream analysis
+
+
+
+
+
+
