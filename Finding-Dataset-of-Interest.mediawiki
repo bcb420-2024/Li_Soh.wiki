@@ -91,7 +91,7 @@ Key Figures:
 ; Fig2
 [[https://github.com/bcb420-2024/Li_Soh/assets/73536862/f42f82b4-c0c4-4bf3-acec-c6a2b88be82e.jpg | width=500px]]
 ; Fig 5
-: [[https://github.com/bcb420-2024/Li_Soh/assets/73536862/0fb74bb9-3124-4f92-84b3-fa5bc2974237.jpg | width=500px]]
+[[https://github.com/bcb420-2024/Li_Soh/assets/73536862/0fb74bb9-3124-4f92-84b3-fa5bc2974237.jpg | width=500px]]
 ; Fig 6
 [[https://github.com/bcb420-2024/Li_Soh/assets/73536862/074f3e9f-8444-4a84-958f-e7c874679ef3.jpg | width=500px]]
 ; Fig 8
