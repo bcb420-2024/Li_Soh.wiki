@@ -1,4 +1,4 @@
-==3 Interpretatio==
+==3 Interpretation==
 <blockquote>
 ; Objective
 * Trying to find a dataset of interest 
