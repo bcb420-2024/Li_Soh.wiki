@@ -1,0 +1,15 @@
+==2 Data Cleaning and Normalization==
+<blockquote>
+; Objective
+* Trying to find a dataset of interest 
+</blockquote>
+
+====2.1 Mapping====
+
+----
+
+====2.2 Cleaning====
+
+----
+
+====2.3 Normalization====
