@@ -5,11 +5,30 @@
 </blockquote>
 
 ====2.1 Mapping====
+* Since the dataset genes are already using HGNC symbols, I need an alternative process to verify that the symbols are up-to-date and correct.
+* There are a number of LOC gene IDs in the dataset, some cannot be mapped to HGNC symbols, but some can.
+* LOC gene IDs are made of "LOC" prefix + EntrezID
+* Found a Stack Overflow thread using <codeClusterProfile</code> to map EntrezIDs to  HGNC symbols.
+* Create a loop to use do mapping if and only if the gene has "LOC" prefix
+* Successfully mapped the genes.
+* Conducted some basic statistics about the updated data and investigate the number of genes that cannot be mapped to HGNC symbol.
 
 ----
 
 ====2.2 Cleaning====
+* Want to filter out data to reduce noisy signals in dataset for more effective downstream analysis
+* Filter out data with low counts against a minimum sample of 3 (since one of the treatment type (MI-503 + PR-957) has only 3 samples).
+* Only 12666 of the initial 38557 genes remained in the filtered dataset. 
 
 ----
 
 ====2.3 Normalization====
+* I want to apply Trimmed Mean of M-values (TMM). This normalization method is based on the hypothesis that most genes are not differentially expressed. 
+* Created visualization of pre and post normalizing to view the effect. 
+* The sampling distribution of the samples are even more aligned with one another after normalization.
+* Created MDS plot to investigate the clustering of our treatment groups. Overall, the replicates generally grouped together.
+* Created the BCV plot to assess the dispersion in our gene dataset.
+* I estimated the common and tagwise dispersion. The common dispersion and trend dispersion is relatively similar to each other. The mean coefficient of variation is around 0.15, which means there isn't too much variation in this dataset. I am not sure if this is good. Maybe there won't be many differentially expressed genes in downstream DEG analysis.
+* Visualize the mean-variance relationship. My dataset follows negative binomial distribution, which satisfy edgeR's protocol
+
+----
