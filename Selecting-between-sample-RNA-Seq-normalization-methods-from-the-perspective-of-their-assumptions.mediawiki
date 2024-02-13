@@ -2,14 +2,41 @@
 : 
 
 ==1 Summary==
+Key Points from the Article:
 
+1.  '''RNA-Seq and Normalization''': 
+* RNA-Seq is a widely used method for studying gene behavior under different biological conditions. Normalization is an essential step in RNA-Seq studies to adjust raw data for factors preventing direct comparison of expression measures.
+
+2. '''Impact of Normalization Errors''': 
+* Errors in normalization can significantly impact downstream analysis, leading to inflated false positives in differential expression analysis. Hence, understanding normalization methods and their assumptions is crucial for accurate analysis.
+
+3. '''Role of Assumptions in Normalization''': 
+* Assumptions provide the link between raw RNA-Seq read counts and meaningful measures of gene expression. The validity of these assumptions greatly influences the performance of normalization methods.
+
+4. '''Choosing Appropriate Methods''': 
+* Researchers must select normalization methods whose assumptions are met and produce meaningful expression measures for the specific experiment. Failure to do so can lead to flawed conclusions and incorrect comparisons.
+
+5. '''Between-Sample Normalization''': 
+* Focuses on technical effects such as differences in sequencing depth between samples, which can distort read count comparisons. Various normalization methods have been proposed to address between-sample effects.
+
+6. '''Importance of Assumption Adherence''': 
+* Many normalization methods rely on assumptions that may be violated in certain biological experiments. Ignoring these violations can lead to errors in downstream analysis and flawed conclusions.
+
+7. '''Evaluation of Normalization Methods''': 
+* Proper evaluation of normalization methods involves considering the assumptions they rely on and their performance under various conditions, including both simulated and real data scenarios.
+
+8. '''Challenges and Solutions''': 
+* Challenges such as symmetric vs. asymmetric differential expression and variations in mRNA/cell amounts affect the performance of normalization methods. Methods like Total Count normalization may outperform others under specific conditions.
+
+9. '''External Controls and Spike-Ins''': 
+* In cases where assumptions are uncertain, normalization with external controls or spike-ins can be considered. However, problems with spike-ins have been identified, necessitating further research to improve their performance.
 
 
 ; Conclusion
-: 
+: Assumptions allow normalization to translate raw read counts into meaningful measures of expression. The correct normalization method to use depends on which assumptions are valid for the biological experiment. Incorrect normalization leads to problems in downstream analysis, such as inflated false positives, that mean results cannot be trusted. No normalization method is perfect, and for every method there exists cases for which the assumptions are violated. There are examples of global shifts in expression that violate assumptions of conventional normalization methods, requiring controls. An understanding of assumptions can help pick the most suitable normalization method for a given experiment.
 
 
 ==2 Key figures==
-; Desc
-: img 
+; Count normalization
+: [https://imgur.com/z8O0uRl Link]
 
