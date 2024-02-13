@@ -1,7 +1,0 @@
-==3 Interpretation==
-<blockquote>
-; Objective
-* Trying to find a dataset of interest 
-</blockquote>
-
-====3.1 Interpretation of my dataset====

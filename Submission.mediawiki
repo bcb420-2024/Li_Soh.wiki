@@ -1,0 +1,13 @@
+==3 Submission==
+<blockquote>
+; Objective
+* Submit Assignment 1
+</blockquote>
+
+====3.1 Process====
+* Knit html.
+* Try knitting pdf, but did not work due to LaTeX issue.
+* Export html, bib, rmd, and nb.html from docker to local. 
+* Verify integrity of the files.
+* Git push to repository.
+* Add link to '''Student Wiki''' and submit on '''Quercus'''
