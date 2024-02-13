@@ -2,14 +2,22 @@
 : 
 
 ==1 Summary==
+1. '''Normalization in RNA-Seq Analysis''': 
+* Normalization is crucial for accurate estimation and detection of differential expression (DE) in RNA-Seq data, similar to microarray data processing.
+2. '''Impact of Biological Differences''': 
+* Biological differences in RNA composition between samples can significantly affect normalization. Contaminants or differences in RNA repertoire must be considered in normalization procedures.
+3. '''Biological and Technical Situations''': 
+* Situations such as sample contamination or true biological differences in RNA composition necessitate appropriate normalization to ensure accurate DE analysis.
+4. '''TMM''':
+* A method to estimate the relative RNA production between two samples, denoted as fk, which represents a global fold change. Since total RNA production cannot be directly estimated, the relative RNA production between samples is more easily determined. The proposed method assumes that the majority of genes are not differentially expressed (DE). It utilizes a weighted trimmed mean of log expression ratios, known as the trimmed mean of M values (TMM), to estimate the ratio of RNA production. The TMM method calculates gene-wise log-fold-changes and absolute expression levels and then trims both M values and A values before taking the weighted average. Precision weights are used to adjust for the variance of log fold changes based on gene read counts. For a two-sample comparison, only one relative scaling factor (fk) is needed, which can adjust library sizes in statistical analysis, such as Fisher's exact test.
 
 
 
 ; Conclusion
-: 
+: The TMM normalization method proves to be a straightforward and effective approach for estimating relative RNA production levels from RNA-seq data. By estimating scale factors between samples, TMM allows for incorporation into existing statistical methods for differential expression (DE) analysis. Our simulations indicate robustness against deviations from the assumption that the majority of genes are not differentially expressed, up to about 30% in one direction. Unlike some RNA-seq strategies and microarray normalization methods, TMM normalization does not require modifying the data itself, preserving its sampling properties for further analysis. The necessity of normalization extends to various high-throughput sequencing applications where sample compositions differ. Our method provides a means to address such compositional differences and technical artifacts, enhancing the reliability of DE analysis. Overall, similar to previous technologies like microarrays, normalization remains a critical step for accurately inferring true expression differences between samples, and TMM offers a simple yet effective solution for RNA-seq data.
 
 
 ==2 Key figures==
-; Desc
-: img 
+; TMM Normalization
+: [https://imgur.com/HaCYZO6 Link]
 
