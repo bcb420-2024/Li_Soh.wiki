@@ -110,8 +110,8 @@ Key Figures:
 # ✅View the supplementary files and choose a dataset for downstream cleaning and analysis
 # ✅Read data into r dataframe
 # ✅Verify the data and check for issues like gene coverage and sample size
-# Collate important annotation
-# Clean sample description for more effective downstream analysis
+# ✅Collate important annotation
+# ✅Clean sample description for more effective downstream analysis
 
 
 
