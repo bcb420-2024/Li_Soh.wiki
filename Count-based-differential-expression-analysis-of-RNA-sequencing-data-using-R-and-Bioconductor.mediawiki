@@ -2,14 +2,29 @@
 : 
 
 ==1 Summary==
+1. '''Identification of Differentially Expressed Genes''': 
+* The protocol focuses on identifying genes with expression level changes across different conditions or experimental factors, such as comparing stimulated versus unstimulated or wild type versus mutant samples.
 
+2. '''Statistical Analysis Tools''': 
+* The protocol utilizes two widely used tools, DESeq and edgeR, both available through the Bioconductor software project, for differential expression analysis.
 
+3. '''Applicability to Various Experimental Designs''': 
+* The protocol is applicable to various experimental designs, including those with multiple experimental factors, covariates, or paired samples, providing flexibility for different study setups.
 
-; Conclusion
-: 
+4. '''Computational Efficiency''': 
+* The protocol offers a state-of-the-art computational and statistical workflow largely based on the R language and Bioconductor software, with hands-on time for small experiments typically less than an hour and computation time less than a day using a standard desktop PC.
+
+5. '''Broad Applications''': 
+* RNA-seq data analysis methods described in the protocol can be applied to various applications beyond transcriptome analysis, including alternative splicing, RNA editing, allele-specific expression, and non-model organism transcriptomes.
+
+6. '''Count-Based Analysis''': 
+* The protocol utilizes a count-based approach for analyzing RNA-seq data, where the number of reads mapped to annotated genes is counted and statistically analyzed to identify quantitative changes in expression levels between experimental groups.
+
+7. '''Flexibility in Count Data Analysis''': 
+* Beyond RNA-seq, the count-based analysis approach described in the protocol can be applied to various types of count data, such as comparative analysis of immunoprecipitated DNA, proteomic spectral counts, and metagenomics data.
 
 
 ==2 Key figures==
-; Desc
-: img 
+; Count-based DE pipeline for RNASeq
+: [[https://github.com/bcb420-2024/Li_Soh/blob/main/img/Figure 1_Count0based DE pipeline for RNASeq.webp | width=500px]] 
 
