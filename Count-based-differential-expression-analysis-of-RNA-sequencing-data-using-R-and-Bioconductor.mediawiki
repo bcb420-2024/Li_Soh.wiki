@@ -26,6 +26,6 @@
 
 ==2 Key figures==
 ; Count-based DE pipeline for RNASeq
-: [[https://github.com/bcb420-2024/Li_Soh/assets/73536862/a6fb7911-4616-41ce-b869-6b4bb4694972 | width=500px]]
+: [[https://github.com/bcb420-2024/Li_Soh/assets/73536862/a6fb7911-4616-41ce-b869-6b4bb4694972.jpg | width=500px]]
 
 
