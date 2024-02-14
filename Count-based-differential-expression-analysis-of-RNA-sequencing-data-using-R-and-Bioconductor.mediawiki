@@ -26,5 +26,5 @@
 
 ==2 Key figures==
 ; Count-based DE pipeline for RNASeq
-: [[https://github.com/bcb420-2024/Li_Soh/blob/main/img/Figure 1_Count0based DE pipeline for RNASeq.webp | width=500px]] 
+: [[https://github.com/bcb420-2024/Li_Soh/blob/main/img/Figure%201_Count0based%20DE%20pipeline%20for%20RNASeq.webp | width=500px]] 
 
