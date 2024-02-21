@@ -1,0 +1,69 @@
+==1 Finding Annotation Resources==
+<blockquote>
+; Objective
+* Find potential annotation resources that may help describe my data.
+* Select the resource that best fit my data.
+* Record characteristics of the selected annotation resource
+</blockquote>
+
+====1.1 Search for potential annotation resources====
+* I opt to use ChatGPT as an initial frame of reference since I don't really have knowledge of annotation resources besides '''Gene Ontology'''
+
+'''ChatGPT Query:'''
+<blockquote>
+Provide a list of annotation data set that adds functional, process, location, disease status ... to a set of gene,  preferably related to leukemia
+</blockquote>
+
+[[https://github.com/bcb420-2024/Li_Soh/assets/73536862/63b14530-6477-4c75-9a86-de7fb6bb9247.jpg | width=500px]]
+
+* TCGA and GO are already taken.
+* Considering [https://sites.broadinstitute.org/ccle/ CCLE]
+* Considering [https://www.proteinatlas.org/ The Human Protein Atlas]
+
+====1.2 Investigating the Resources====
+
+; CCLE
+
+* Large-scale genetic characterization of > 1000 cancer cell lines
+* Cell line repos that were used: ATCC, DMSZ, KCLB
+* exon sequencing of > 1600 cancer genes
+* Characterization of expressed mRNAs thru RNASeq
+* Defining CCLE proteome via mass spec.
+* Quantification of Ser, Thr, Tyr for interest in antibody-drug conjugates, ADCC.
+
+; Datasets
+* List of Cell Lines
+* Genetic Data (Merged mutation calls)
+* RNASeq Gene expression Data (RPKM, RSEM, read counts, Exon inclusion ratio etc)
+* miRNA expr data
+* Fusion calls
+* Epigenetic & Histone Modification Data (Methylation)
+* Global Chromatin Profiling Data
+* Proteomics Data (Mass spec, RPPA anitbody)
+* Metabolomics dataset
+
+Initial Impression: Doesn't seem that user friendly. A bit difficult to locate the actual resources. Links to another page for downloadable data. Will explore this resource further if HPA doesn't work out. (2024-02-21)
+
+
+; The Human Protein Atlas
+
+
+
+====1.3 Collating Info on CCLE in Journal & Google Doc====
+
+# What sort of data is it? What sort of information does it offer us?
+# When and where was it published? Was it published?
+# Is this annotation set updated regularly or is it a static source?
+# Where can I find this data? (link to the download web address or ftp site or publication where it can be found)\
+# How is the data formatted and released? Does it exist in some sort of standard file format?
+# What identifiers are associated with these annotations?
+
+
+
+
+
+
+
+
+
+
