@@ -46,23 +46,58 @@ Initial Impression: Doesn't seem that user friendly. A bit difficult to locate t
 
 
 ; The Human Protein Atlas
+* Most recent release: V23.0 (released: 2023-06-19)
+** over 17200 human genes (87% protein-coding genes)
+** 27 500 antibodies
+** has PPI and PMI(Protein Metabolic interaction); can be integrated with other data
+** 3d protein structures with domains, antigen sequence, transmembrane regions features
+** Expr Clustering of genes
+** scRNASeq data
+** has cancer cell lines (n=610)
+** mapped to Ensembl ID
 
+Features
+* Web Search
+* Extensive field options and exclusions for queries (eg can search protein name, geneID, disease name etc)
+* Example Page: [https://www.proteinatlas.org/ENSG00000204264-PSMB8 PSMB8]
+* Page contain following annotations:
+** Protein name, Gene name, Protein class, protein structure
+** Location and tissue profile
+** Tissue RNA expression annotations
+** immune cell annotations
+** Cancer profiling/ annotations
+** Ontology such as Protein & molecular function, biological process, gene summary (collated from UniProt and Entrez)
+* Information about cell lines (eg. [https://www.proteinatlas.org/humanproteome/cell+line/Leukemia Leukemia Cell Lines])
+* Disease type and protein level in blood (HDBA) (eg. has a page about [https://www.proteinatlas.org/humanproteome/disease/acute+myeloid+leukemia AML] & brief descriptions)
 
+Data Accessibility
+* Downloadable data
+* Data for single entry: XML, RDF, TSV, JSON (eg http://www.proteinatlas.org/ENSG00000134057.xml)
+* Has Publication data (data for publication)
 
 ====1.3 Collating Info on CCLE in Journal & Google Doc====
 
 # What sort of data is it? What sort of information does it offer us?
-#* 
+#* Expression levels of protein across different human tissues and cell types
+#* Subcellular localization of proteins
+#* Tissue specificity
+#* Protein's association with pathology and disease(s)
+#* Protein function based on expr pattern & interaction(not as good as UNIPROT)
+#* PPI
 # When and where was it published? Was it published?
-#*
+#* 2023-06-19
 # Is this annotation set updated regularly or is it a static source?
-#*
+#* Yes, this is the 23rd version (started 2003).
 # Where can I find this data? (link to the download web address or ftp site or publication where it can be found)
-#*
+#* https://www.proteinatlas.org/
+#* Download: https://www.proteinatlas.org/about/download
 # How is the data formatted and released? Does it exist in some sort of standard file format?
-#*
+#* Depending on datatype: CSV/TSV, RDF, XML, JSON
 # What identifiers are associated with these annotations?
-#*
+#* Ensembl ID
+#* Gene Name
+#* GO ID
+#* UniProt ID
 
 
 
