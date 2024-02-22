@@ -89,8 +89,8 @@ Data Accessibility
 # Is this annotation set updated regularly or is it a static source?
 #* Yes, this is the 23rd version (started 2003).
 # Where can I find this data? (link to the download web address or ftp site or publication where it can be found)
-#* https://www.proteinatlas.org/
-#* Download: https://www.proteinatlas.org/about/download
+#* [https://www.proteinatlas.org/]
+#* Download: [https://www.proteinatlas.org/about/download]
 # How is the data formatted and released? Does it exist in some sort of standard file format?
 #* Depending on datatype: CSV/TSV, RDF, XML, JSON
 # What identifiers are associated with these annotations?
