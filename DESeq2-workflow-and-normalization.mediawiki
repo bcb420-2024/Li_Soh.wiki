@@ -1,0 +1,56 @@
+==3 DESeq2 workflow and normalization==
+<blockquote>
+; Objective
+* Learn more about Differential Gene Expression Analysis
+* How to use DESeq2
+</blockquote>
+
+====3.1 DESeq2 Workflow tutorial====
+Link: [https://www.youtube.com/watch?v=OzNzO8qwwp0&ab_channel=Bioinformagician DESeq2 Workflow tutorial]
+
+; Req'd
+* DeSeq2
+* tidyverse
+* airway (data used for this tutorial)
+
+; Preparing Count data
+* read.csv("<countData_file>")
+* read.csv("<sampleInfo_file>")
+* Collapse technical replicates, but NOT biological replicates
+* check to make sure row names in sampleInfo atches col names in countData
+
+; Construct DESeqDataset (DDS) object
+* DESeqDataSetFrom Matrix(counts= , colData=, design=~"<designFactor>")
+* filter genes with low counts to increase speed of computation
+* set factor level (set one level as reference)
+** dds$<factor> <- relevel(dds$<factor>, ref="<level>")
+
+; Run DESeq
+<pre> dds <- DESeq(dds) </pre>
+* res <- results(dds)
+** log2 FC
+** Wald test p-val
+** + : upregulated
+** - : downregulated
+** adj p-val: correct for multiple testing to reduce false positive
+** if there are multiple levels, we can contrast each of them to the referenced level
+* results(dds, alpha=0.01, contrast=c("<factor>", "<compare_level>", "<reference_level>"))
+
+; Visualization
+* MA plot
+** plotMA(res)
+** blue dots: genes that have adj p-val < 0.05; 
+** col: fold change (higher/ lower good)
+** row: mean of normalized count (further right means higher average expr lvl [highly expressed in general])
+
+====3.2 DESeq2 Basics Explained====
+Link: [https://www.youtube.com/watch?v=0b24mpzM_5M&ab_channel=Bioinformagician DESeq2 Basics]
+
+* 
+
+
+
+
+
+
+
