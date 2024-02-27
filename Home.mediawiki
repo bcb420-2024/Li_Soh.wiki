@@ -11,6 +11,7 @@ You can reach me at lq.soh@mail.utoronto.ca
 ## [[Account Setup]]
 ## [[Docker Set Up and R Basics Review]]
 ## [[Bioinfo Basics Review]]
+## [[DESeq2 workflow and normalization]]
 
 # Literature Review
 ## [[The five pillars of computational reproducibility: bioinformatics and beyond]]
