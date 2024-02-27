@@ -46,7 +46,34 @@ Link: [https://www.youtube.com/watch?v=OzNzO8qwwp0&ab_channel=Bioinformagician D
 ====3.2 DESeq2 Basics Explained====
 Link: [https://www.youtube.com/watch?v=0b24mpzM_5M&ab_channel=Bioinformagician DESeq2 Basics]
 
-* 
+* Count: # of reads that mapped to a gene
+* Fit to Poisson distribution
+** # of samples high, probability of fitting to a specific value low
+** good for RNASeq data because: millions of read; probability that a read mapped to a specific gene is low
+* for DGE: poisson not really good, because the parameter relies on knowing variance = mean
+** but for count data, mean != variance
+* Use Negative Binomial which has a parameter to account for extra variance
+
+; What does DESeq do
+* For each gene (in the DESeq() function):
+** estimate size factor
+** estimate dispersion
+** fit lin mod
+* then do hypothesis testing
+* need to account for library size (sequencing depth/ difference in sequence between samples) and library compositions
+
+* Estimating dispersion
+** Step 1: get dispersion estimates for each gene
+** Step 2: Fit curve to gene-wise dispersion estimates
+** Step 3: Shrink gene-wise dispersion estimate towards curve
+
+* Fit lin mod
+** Generalized linear model
+** [[https://github.com/bcb420-2024/Li_Soh/assets/73536862/27f8058a-cbff-4942-a22d-8e625131f3cf.jpg | width=500px]]
+** For 2 factor level (1 ref level + 1 compare level)
+** [[https://github.com/bcb420-2024/Li_Soh/assets/73536862/9b1dbd60-f237-44bc-a975-014fcee1bd4f.jpg | width=500px]]
+
+
 
 
 
