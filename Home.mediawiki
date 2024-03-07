@@ -29,5 +29,8 @@ You can reach me at lq.soh@mail.utoronto.ca
 # Annotation Resources
 ## [[Finding annotation resource]]
 
+# G:Profiler
+## [[Enrichment Analysis via G:Profiler]]
+
 
 {{CC-By}}
