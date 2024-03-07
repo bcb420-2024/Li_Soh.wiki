@@ -32,5 +32,7 @@ You can reach me at lq.soh@mail.utoronto.ca
 # G:Profiler
 ## [[Enrichment Analysis via G:Profiler]]
 
-
+# Assignment 2: Differential Gene Expression and Preliminary ORA
+## [[Differential Gene Expression]]
+## [[Thresholded Over-Representation Analysis]]
 {{CC-By}}
