@@ -6,22 +6,53 @@
 </blockquote>
 
 ====1.1 Running the G-profiler Query====
+* Copy .txt file from [https://github.com/bcb420-2020/Student_Wiki/blob/master/genelist.txt] into g:profiler query box
+* Within adv option, select '''Bejamini-Hochberg FDR''' for Significance threshold
+* Within Data sources, select '''GO biological process, Reactome, WikiPathways''' and de-select the rest
+* Run Query
+* Issue: some genes are ambiguous, so I select the Ensembl ID with the most GO annotations for each of them
+* Rerun query
+* Result
+[[https://github.com/bcb420-2024/Li_Soh/assets/73536862/d57d6e07-52b6-41a6-a64b-9d1a47014622.jpg | width=1000px]]
+* Gene-sets that passed the threshold in:
+** GO: 1478
+** REAC: 131
+** WP: 60
+* Snapshot of Detailed Result
+** Colored means the gene is found in gene-set
+** Ranked by p-adj (most sig to least sig)
+[[https://github.com/bcb420-2024/Li_Soh/assets/73536862/af656fcd-9ca5-47cc-8efc-41da9804065a.jpg | width=1000px]]
+
 
 
 
 ====1.2 Analyzing the query results====
 # What is the top term returned in each data source?
+#* GO: immune system process, immune response
+#* REAC: Immune System, Adaptive Immune System
+#* WP: Allograft rejection
 
 # How many genes are in each of the above genesets returned? (hint, in the Detailed results tab of g:profiler results if you click on the arrows next to the stats heading you will be able to see the number of genes in a term, number of genes in your query and number of genes in your query that are also in your term)
+#* GO immune system process: 2776
+#* REAC Immune System: 2052
+#* WP Allograft rejection: 88
 
 # How many genes from our query are found in the above genesets?
+#* GO immune system process: 290/432
+#* REAC Immune System: 222/337
+#* WP Allograft rejection: 32/296
 
-4. Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?
+# Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?
+#* Yes it did
+#* GO BP (antigen processing and presentation): 44/432 in gene-set=115 
+#* REAC (Immunoregulatory Interactions b/w a Lymphoid...): 47/337 in gene-set=181
+#* WP (Allograft rejection): 32/296 in gene-set=88 [Note: this one did not change, because gene-set is already below 200] 
 
-5. Which of the 4 ovarian cancer expression subtypes do you think this list represents?
+# Which of the 4 ovarian cancer expression subtypes do you think this list represents?
+#* The 4 subtypes of ovarian cancer expression is  mesenchymal, proliferative, immunoreactive, and differentiated. I think that this list represent the '''immunoreactive''' subtype, since the top pathways are immune-system related.
 
-6. Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?
-
+# Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with in g:profiler?
+#* It is not found in any of the pathways returned by g:profiler. In Ensembl anotation for TFEC, it is involved in the regulation of DNA transcription, not immune response/system. Perhaps it may regulate the DNA transcription as part of the immune response?
 
 
 
