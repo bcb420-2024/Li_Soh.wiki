@@ -46,7 +46,7 @@
 #* Yes it did
 #* GO BP (antigen processing and presentation): 44/432 in gene-set=115 
 #* REAC (Immunoregulatory Interactions b/w a Lymphoid...): 47/337 in gene-set=181
-#* WP (Allograft rejection): 32/296 in gene-set=88 [Note: this one did not change, because gene-set is already below 200] 
+#* WP (Allograft rejection): 32/296 in gene-set=88 (Note: this one did not change, because gene-set is already below 200) 
 
 # Which of the 4 ovarian cancer expression subtypes do you think this list represents?
 #* The 4 subtypes of ovarian cancer expression is  mesenchymal, proliferative, immunoreactive, and differentiated. I think that this list represent the '''immunoreactive''' subtype, since the top pathways are immune-system related.
