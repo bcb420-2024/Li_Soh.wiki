@@ -5,7 +5,7 @@
 * Interpret the results
 </blockquote>
 
-====1.1 Set up the requisites for DGE====
+===1.1 Set up the requisites for DGE===
 # I have filtered and normalized my dataset in [https://github.com/bcb420-2024/Li_Soh/wiki/Data-Cleaning-and-Normalization A1]
 # To determine which factor to choose for '''Model Design''':
 #* only '''Treatment''' has multiple levels, all other factors are constant
@@ -19,4 +19,6 @@
 # Correction to control FDR (False Discovery Rate): Benjamini-hochberg (B-H)
 #* chose B-H because it balances controlling FDR and statistical power (finding DE genes). Bonferroni is too conservative, and harder to extract DE genes when there are many hypothesis testing (12666 genes ~= 12666 hypothesis).
 
-====1.2 Performing 
+----
+
+===1.2 Performing DGE===
