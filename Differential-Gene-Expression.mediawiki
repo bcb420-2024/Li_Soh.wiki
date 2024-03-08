@@ -1,0 +1,22 @@
+==1 Differential Gene Expression==
+<blockquote>
+; Objective
+* Conducting DGE on my normalized dataset
+* Interpret the results
+</blockquote>
+
+====1.1 Set up the requisites for DGE====
+# I have filtered and normalized my dataset in [https://github.com/bcb420-2024/Li_Soh/wiki/Data-Cleaning-and-Normalization A1]
+# To determine which factor to choose for '''Model Design''':
+#* only '''Treatment''' has multiple levels, all other factors are constant
+# Check MDS plot to make sure there are great separation between the levels to make it suitable for model design
+# Set up <code>model_design</code> based on chosen factor ("Treatment"
+# Create <code>expression Matrix</code> from the normalized dataset
+# Potential test to be used for model: 
+#* exactTest: since we only have one factor, this test may be suitable (EDIT: found out that exactTest works better with 2 levels only, but "Treamtnet" has 3 levels". Therefore, I will most likely not use this test)
+#* Quasi Likelihood (glmQLFTest): generally used for bulk RNASeq experiment, should work too?
+#* Likelihood Ratio Test (glmLRTest): not this one since we don't have limited number of samples
+# Correction to control FDR (False Discovery Rate): Benjamini-hochberg (B-H)
+#* chose B-H because it balances controlling FDR and statistical power (finding DE genes). Bonferroni is too conservative, and harder to extract DE genes when there are many hypothesis testing (12666 genes ~= 12666 hypothesis).
+
+====1.2 Performing 
