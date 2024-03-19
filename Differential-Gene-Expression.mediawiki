@@ -26,3 +26,30 @@
 <blockquote>
 It came to my attention that 2 of the samples (MI-503 Replicate #3 and DMSO Replicate #3) were not grouped properly in the MDS plot (figure below). I subsequently performed DGE analysis on the data and looked at the heatmap (figures below). It was especially evident in DMSO vs Combination where I noticed DMSO Replicate #3 incorrectly grouped with the Combinations samples. I checked my initial datasets and procedures conducted in A1 and find no errors. Thus, I suspect there might be mislabeling of the samples. With the advice of Professor Isserlin, I removed them as I re-do the filtering, normalization and DGE analysis.
 </blockquote>
+
+# Remove problematic samples: sample went from 3-4-4 to 3-3-3 (11 ➡️ 9)
+# Redo filtering & normalization
+# All other plots (from A1) looks OK, no significant deviation
+# perform edgeR DE to find up-regulated & down-regulated genes
+# Visualize with:
+#* MA plots --more significant genes than anticipated
+#* Heatmap --clustering  looks good
+
+
+----
+
+===1.3 Thresholded ORA===
+
+Conducting ORA with G:Profiler. The settings for the run:
+* Annotation Data: GOBP, Reactome, WikiPathways
+
+The top pathways from the result makes sense in the context of my dataset. Many of the genes are associated with DNA replication, gene expression pathways, cell cycle, and proteasome degradation. Since the paper is trying to identify genes that can reduce cancer genes from spreading by silencing proteasome subunit PSMB-8, these pathways make sense. 
+
+
+----
+
+===1.4 Conclusion===
+
+On my initial workflow, I noticed issues with the MDS plot, heatmap clustering, and number of differentially expressed genes. I make the decision to remove the problematic samples per the advice of Professor Isserlin, and re-do filtering and normalization. In this assignment, I have successfully conducted differential gene expression analysis via EdgeR, as well as preliminary thresholded over-representation analysis via G:Profiler.
+
+
