@@ -11,8 +11,8 @@
 
 # Download GSEA App; already have current Java installed
 # Download the 2 files: 
-#* Download rank file: [mesenchymal vs immuno rank file](https://github.com/bcb420-2020/Student_Wiki/blob/master/MesenvsImmuno_RNASeq_ranks.rnk)
-#* Download gene set: [baderlab geneset](http://download.baderlab.org/EM_Genesets/)
+#* Download rank file: [https://github.com/bcb420-2020/Student_Wiki/blob/master/MesenvsImmuno_RNASeq_ranks.rnk mesenchymal vs immuno rank file]
+#* Download gene set: [http://download.baderlab.org/EM_Genesets/ baderlab geneset]
 # Conduct GSEA on the app:
 ## Load data: rank file & gene set
 ## Run GSEA preranked:
