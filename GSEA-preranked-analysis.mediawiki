@@ -6,6 +6,23 @@
 * Analyze the results
 </blockquote>
 
-====1.1 Running GSEA====
-# Download rank file: [mesenchymal vs immuno rank file](https://github.com/bcb420-2020/Student_Wiki/blob/master/MesenvsImmuno_RNASeq_ranks.rnk)
-# Download gene set: [baderlab geneset](http://download.baderlab.org/EM_Genesets/)
+===1.1 Running GSEA===
+* had issue running GSEA image on Docker R; opt to used the app for this homework
+
+# Download GSEA App; already have current Java installed
+# Download the 2 files: 
+#* Download rank file: [mesenchymal vs immuno rank file](https://github.com/bcb420-2020/Student_Wiki/blob/master/MesenvsImmuno_RNASeq_ranks.rnk)
+#* Download gene set: [baderlab geneset](http://download.baderlab.org/EM_Genesets/)
+# Conduct GSEA on the app:
+## Load data: rank file & gene set
+## Run GSEA preranked:
+##* set no collapse
+##* set nperm: 1000
+##* set Analysis name: Mesen_vs_Immuno
+##* set gene-set max size: 200 (default 500)
+##* set gene-set min size: 15 (default 15)
+##* set result destination folder: D:\UofTY4S2\BCB420\GSEA_hmwrk
+##* '''Run'''
+
+
+===1.2 Analyze Results and Interpret===
