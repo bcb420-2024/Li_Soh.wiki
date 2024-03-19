@@ -53,7 +53,7 @@ Note: FDR < 25% is very lax threshold; may have more robust result at FDR < 5%
 [[https://github.com/bcb420-2024/Li_Soh/assets/73536862/28634a78-1657-4397-b60f-580be7c2427c.jpg | width=200px]]
 <br>
 
-How to analyze GSEA plot:
+How to analyze GSEA plot: <br>
 [[https://github.com/bcb420-2024/Li_Soh/assets/73536862/5d9a169b-88fd-4950-9a80-a73c51d23d93.jpg | width=400px]]
 
 ----
