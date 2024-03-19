@@ -1,0 +1,11 @@
+==1 GSEA preranked procedure and analysis==
+<blockquote>
+; Objective
+* Learn the basics on how GSEA is performed
+* Figure out how to use GSEA Desktop App
+* Analyze the results
+</blockquote>
+
+====1.1 Running GSEA====
+# Download rank file: [mesenchymal vs immuno rank file](https://github.com/bcb420-2020/Student_Wiki/blob/master/MesenvsImmuno_RNASeq_ranks.rnk)
+# Download gene set: [baderlab geneset](http://download.baderlab.org/EM_Genesets/)
