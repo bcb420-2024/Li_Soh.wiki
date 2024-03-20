@@ -1,0 +1,51 @@
+==1 Workflow==
+
+# Explore: data distribution, sample relationship
+# Clean: filtering by removing low count, MDS plot (grouping)
+# Normalize: calcNormFactors(RNASeq), TMM, can visualize via boxplot
+#* tighten the curve
+# Score: edgeR/ DESeq/ limma
+
+
+'''edgeR'''
+* assumes Negative Binomial distribution: use V plot to check disttribution
+* calculate dispersion: check with BCV plot
+** scoring uses common dispersion; we want trend dispersion to be as close to the common dispersion
+** the closer the two lines are, the less variations between samples
+* QLM to fit data
+* QLF-test to test for DEG
+** visualize with MA plot/ volcano for sig expr genes
+** visualize with HeatMap: shows clustering of groups
+
+
+'''Analysis'''
+# Thresholded (ORA)
+#* pathway enrichment analysis via G:profiler (assumes hypergeometric)
+#* Genes --> Pathway
+#* feed in with upreg, downreg, or both
+# Non-thresholded (GSEA or GSVA)
+#* INCLUDE non-DEG, they may contribute to pathway analysis even if they are not upreg/ downreg
+#* Need 2 files: rank file & gene-set from a pathway database (Bader lab genesets)
+#* For every gene-set in my set, GSEA will calculate Enrichment Score (ES) and p-val; ES comparison after randomization
+
+
+'''GSEA Misc'''
+* NES = (ES) &divide; (mean[ES] for all permutation of gene-set)
+* Gene-set perm (GSP) vs phenotype perm (PP): PP not optimized for RNASeq; PP also requires enough samples or permutation may be biased
+* gene-set size: if size too big, result may be too generalized and (too much coverage); if size too small, result may not have enough statistical power (too specific) 
+** coverage vs specificity
+* ES --> pval
+* NES --> FDR
+* ⬆️ ES/ NES --> ⬇️ pval/ FDR
+* NES > 1.4, usually give significant results 
+<blockquote>
+HELPFUL TIP if no/ little result:
+1. Increase from no-IEA to IEA (inferred from eletronic annotation)
+2. Increase max-size gene-set to 500
+3. play around with FDR threshold?
+
+
+
+
+
+
