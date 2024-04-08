@@ -1,0 +1,77 @@
+==1 GSEA and Enrichment Map==
+<blockquote>
+; Objective
+* Conducting GSEA
+* Create Enrichment Map via Cytoscape
+* Annotate the map
+* Post-analysis using human drug gene sets
+* Interpret the results
+</blockquote>
+
+===1.1 Set up the requisites for GSEA===
+# Download Java, as it's a pre-req for GSEA 
+# Download and install the GSEA 4.3.3 for CLI software from the Broad Institute website (https://www.gsea-msigdb.org/gsea/downloads.jsp).
+# Learning how to create GSEA commands via R
+
+----
+
+===1.2 Performing GSEA===
+
+# Preparing input files:
+#* Gene expression data
+#* Phenotype File (DMSO vs Combination)
+#* Specify the parameters for running GSEA, such as the number of permutations for calculating significance and the type of enrichment statistic (enrichment score, normalized enrichment score, etc.).
+# Run the analysis code
+# Analyze the result: gene sets/pathways that are significantly enriched in one phenotype compared to another. These are indicated by a high normalized enrichment score (NES) and a low false discovery rate (FDR) or adjusted p-value.
+# Check the enrichment plots
+# The results are expected, and in-line with previous ORA analysis and findings from the original paper
+
+
+----
+
+===1.3 Enrichment Map via Cytoscape===
+
+Next, I want to create enrichment map via cytoscape using RCy3 package in R.
+
+# Install EnrichmentMap and AutoAnnotate apps in Cytoscape
+# Input file: significant gene sets list and the GSEA results file into Cytoscape.
+# Set parameters: FDR q-value of < 0.05 as initial cutoff value
+# Use Combined similarity, with coefficient set to 0.375 (default value)
+# Generate the map, which will display gene sets as nodes and connections between similar gene sets as edges.
+# Adjust node size and color based on NES
+# Use layout algorithms to organize the nodes for better visualization
+
+----
+
+===1.4 Analyzing the enrichment map and annotate===
+
+# Identify clusters of densely connected gene sets, which represent groups of functionally related pathways.
+# Focus on highly connected nodes (gene sets) with significant NES values, indicating strong enrichment
+# Look for hubs or central nodes that connect multiple clusters, representing key biological processes affected by the combination treatment.
+# Compare the enrichment map with known biological pathways or processes to identify potential mechanisms affected by the combination treatment.
+# Consider the direction of enrichment (upregulated or downregulated) for each gene set to understand the overall impact of the treatment. Red nodes are positive (Combination treatment), blue nodes are negative (DMSO control treatment).
+# "Create summary network" to collapse the enrichment map into theme network. This allows for even clearer visualization of key pathways and common themes found in the GSEA results, noticeably gene expression pathways and protein degradation pathways (in DMSO group).
+
+----
+
+===1.5 Post-analysis===
+
+Post-analysis using drug gene sets involves examining the enrichment of predefined gene sets related to drug response or drug mechanisms to gain insights into the effects of treatment on specific pathways or mechanisms. 
+
+Steps to perform the post-analysis:
+# Curated gene sets related to drug response, drug metabolism, drug targets, or pathways associated with drug mechanisms of action from [https://download.baderlab.org/EM_Genesets/current_release/Human/symbol/DrugTargets/Human_DrugBank_approved_symbol.gmt Bader Lab], which consists of approved drug symbols from human Drug Bank.
+# Added it onto my enrichment map to see how the drugs and the gene sets enriched in my GSEA results are connected. Found some interesting findings (2 particular drugs not really mentioned in the original paper)
+# Filter the GSEA results to identify drug-related gene sets that show significant enrichment compared to the control condition.
+# Compare the enriched drug-related gene sets with known drug mechanisms or pathways to validate the findings and gain insights into the mode of action of the treatment.
+
+
+----
+
+===1.6 Conclusion===
+
+I had difficulty automating the enrichment map and annotation creation via RCy3 in R. For unknown reasons, my cytoscape software keeps crashing during established connection via RCy3, which leads to me constantly restarting the process. That being said, I gain a good understanding of my gene expression data set, and enjoyed analyzing the gene sets enriched in my GSEA results. This assignment gave me a better understanding of the underlying pathways involved in AML and the potential drug targets for future AML treatments.
+
+
+----
+
+{{CC-BY}}
