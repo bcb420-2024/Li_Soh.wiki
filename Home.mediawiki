@@ -38,4 +38,9 @@ You can reach me at lq.soh@mail.utoronto.ca
 
 # GSEA
 ## [[GSEA preranked analysis]]
+
+# Assignment 3:  Data set Pathway and Network Analysis
+## [[GSEA and Enrichment Map]]
+
+
 {{CC-By}}
